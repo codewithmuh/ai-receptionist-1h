@@ -1,6 +1,6 @@
-# Sarah: an AI phone receptionist (Claude + Vapi + Google Calendar)
+# How to build an AI receptionist with Claude Code (Claude + Vapi + Google Calendar)
 
-The code from the video **"How to Build an AI Receptionist with Claude Code in 1 Hour"**: [VIDEO LINK]
+The code from the video **"How to Build an AI Receptionist with Claude Code in 1 Hour"**: https://youtu.be/aITeT24ezqo
 
 Sarah answers the phone for a made-up dental clinic, Bright Smile Dental. She checks free times, books
 and cancels appointments in a real Google Calendar, and takes messages. Claude Code built this repo on
