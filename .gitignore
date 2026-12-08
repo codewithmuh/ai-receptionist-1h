@@ -1,0 +1,31 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+credentials/
+# Google service account keys and other JSON key files (by pattern)
+*.json
+!.claude/settings.json
+*.pem
+*.p12
+*.key
+
+# Data the server writes at runtime
+messages.jsonl
+messages*.jsonl
+data/
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local tools and OS files
+.claude/settings.local.json
+.DS_Store
